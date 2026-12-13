@@ -52,5 +52,5 @@ The original SoftRF project and protocol definitions are maintained by the SoftR
 
 This project is licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later).
 
-![Profile views](https://hits.sh/github.com/gh4chris.svg?style=flat-square&label=Profile%20Views&color=green)   
-![Profile views](https://hits.sh/github.com/gh4chris.svg?style=plastic&view=today-total)
+![Profile views](https://hits.sh/github.com/gh4chris/SoftRF-online-configurator.svg?style=flat-square&label=Profile%20Views&color=green)   
+![Profile views](https://hits.sh/github.com/gh4chris/SoftRF-online-configurator.svg?style=plastic&view=today-total)
