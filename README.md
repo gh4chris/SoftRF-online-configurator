@@ -51,3 +51,6 @@ The original SoftRF project and protocol definitions are maintained by the SoftR
 ![GPLv3 Logo](https://www.gnu.org/graphics/gplv3-with-text-136x68.png)
 
 This project is licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later).
+
+![Profile views](https://hits.sh/github.com/gh4chris.svg?style=flat-square&label=Profile%20Views&color=green)   
+![Profile views](https://hits.sh/github.com/gh4chris.svg?style=plastic&view=today-total)
